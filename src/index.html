@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RTU Study Support Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1>RTU Study Support Portal</h1>
+
+  <!-- Login Box -->
+  <div class="box login-box">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+  </div>
+
+  <!-- Register Box -->
+  <div class="box register-box" style="display: none;">
+    <h2>Register</h2>
+    <input type="text" id="fullName" placeholder="Full Name" />
+    <input type="text" id="collegeName" placeholder="College Name" />
+    <input type="text" id="semester" placeholder="Semester" />
+    <input type="text" id="collegeId" placeholder="College ID Number" />
+    <input type="file" id="idCardImage" accept="image/*" />
+    <input type="email" id="regEmail" placeholder="Email" />
+    <input type="password" id="regPassword" placeholder="Password" />
+    <button onclick="register()">Register</button>
+    <p>Already registered? <a href="#" onclick="showLogin()">Login</a></p>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" style="display:none;"></div>
+
+  <!-- Correct script placement -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
